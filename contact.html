@@ -9,20 +9,16 @@
 </head>
 <body>
 
-    <!-- En-tête du site -->
     <header>        
         <div class="header-gauche">
-            <a href="index.html">
-                <img src="image/Logo_ulco.svg" alt="Logo de l'ULCO" class="logo_ulco">
-            </a>
+            <a href="index.html"><img src="image/Logo_ulco.svg" alt="Logo ULCO" class="logo_ulco"></a>
             <h1>Lachaire Louis - Mon portfolio</h1>
         </div>
         <a href="https://www.univ-littoral.fr" target="_blank" rel="noopener noreferrer">
-        <img src="image/ulco_batiment.avif" alt="Bâtiment de l'ULCO" class="batiment_ulco">
+            <img src="image/ulco_batiment.avif" alt="Bâtiment ULCO" class="batiment_ulco">
         </a>
     </header>
 
-    <!-- Menu de navigation principal -->
     <nav> 
         <ul class="menu-navigation">
             <li><a href="index.html">Accueil</a></li>
@@ -34,12 +30,9 @@
         </ul>
     </nav>
 
-    <!-- Contenu principal -->
     <main>
         <div class="conteneur-contact">
             <h2>Me contacter</h2>
-            <p>Vous avez une question, un projet ou une remarque ? N'hésitez pas à m'envoyer un message via le formulaire ci-dessous.</p>
-
             <form action="#" method="POST" class="formulaire-contact">
                 <div class="groupe-champ">
                     <label for="nom">Nom :</label>
@@ -52,14 +45,26 @@
                 </div>
 
                 <div class="groupe-champ">
-                    <label for="message">Message :</label>
-                    <textarea id="message" name="message" rows="6" required placeholder="Écrivez votre message ici..."></textarea>
+                    <label for="sujet">Sujet :</label>
+                    <select id="sujet" name="sujet" required>
+                        <option value="">-- Choisissez un sujet --</option>
+                        <option value="projet">Proposition de projet</option>
+                        <option value="stage">Offre de stage / alternance</option>
+                        <option value="autre">Autre demande</option>
+                    </select>
                 </div>
 
-                <button type="submit" class="btn-envoyer">Envoyer le message</button>
+                <div class="groupe-champ">
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Écrivez votre message..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-envoyer">Envoyer</button>
             </form>
         </div>
     </main>
+
+    <footer>copyright - <a href="a-propos.html">mentions légales</a></footer>
 
 </body>
 </html>
