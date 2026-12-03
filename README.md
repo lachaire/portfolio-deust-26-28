@@ -18,7 +18,7 @@ Ce projet a été réalisé par **Lachaire Louis** dans le cadre du cours de dé
 * **JavaScript (JS)** : Langage de programmation côté client pour la manipulation du DOM et la gestion des événements interactifs.
 * **Git & GitHub** : Suivi de versioning et gestion du dépôt distant.
 * **GitHub Pages** : Hébergement et déploiement en ligne du site statique.
-*(Autres langages et outils explorés dans les projets personnels : [https://lachaire.github.io/portfolio-deust-26-28/projets.html#:~:text=Voir%20le%20d%C3%A9p%C3%B4t-,Projets%20favoris,-Minecraft%20en%20Rust](Python, Rust, FFmpeg)*.
+*(Autres langages et outils explorés dans les projets personnels : [Site web en ligne (GitHub Pages)](https://lachaire.github.io/portfolio-deust-26-28/projets.html#:~:text=Voir%20le%20d%C3%A9p%C3%B4t-,Projets%20favoris,-Minecraft%20en%20Rust) (Python, Rust, FFmpeg)*
 
 ---
 
@@ -41,4 +41,4 @@ This project was created by **Lachaire Louis** as part of the front-end web deve
 * **JavaScript (JS)**: Client-side programming language for DOM manipulation and event handling.
 * **Git & GitHub**: Version control and remote repository management.
 * **GitHub Pages**: Static site hosting and deployment.
-*(Other tools & languages explored in personal projects: [https://lachaire.github.io/portfolio-deust-26-28/projets.html#:~:text=Voir%20le%20d%C3%A9p%C3%B4t-,Projets%20favoris,-Minecraft%20en%20Rust](Python, Rust, FFmpeg)*.
+*(Other tools & languages explored in personal projects: [Site web en ligne (GitHub Pages)](https://lachaire.github.io/portfolio-deust-26-28/projets.html#:~:text=Voir%20le%20d%C3%A9p%C3%B4t-,Projets%20favoris,-Minecraft%20en%20Rust) (Python, Rust, FFmpeg)*.
