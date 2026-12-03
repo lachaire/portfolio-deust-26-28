@@ -1,212 +1,46 @@
-/* === Style de base & Flexbox (Footer en bas) === */
-body {
-  background-color: #bbbbbb;
-  color: #333333;
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 10px;
-  font-size: 16px;
-  display: flex;
-  flex-direction: column;
-  min-height: 90vh;
-}
+/* === Global : toutes les pages === */
+body { background:#bbb; color:#333; font:16px Arial,sans-serif; margin:0; padding:10px; display:flex; flex-direction:column; min-height:90vh; }
+@media (min-width:768px) { body { font-size:18px; padding:20px; } }
+@media (min-width:1024px) { body { font-size:20px; padding:40px; } }
+footer { margin-top:auto; }
+img { max-width:100%; height:auto; }
 
-/* Tailles selon les écrans (Responsive) */
-@media (min-width: 768px) {
-  body {
-    font-size: 18px;
-    padding: 20px;
-  }
-}
+/* === En-tête : toutes les pages === */
+header, .header-gauche, .cv-boutons /* cv.html */ { display:flex; align-items:center; gap:15px; }
+header { justify-content:space-between; }
+.logo_ulco { width:90px; }
+.batiment_ulco { width:350px; max-height:150px; object-fit:cover; border-radius:20px; }
 
-@media (min-width: 1024px) {
-  body {
-    font-size: 20px;
-    padding: 40px;
-  }
-}
+/* === Menu : toutes les pages === */
+.menu-navigation { list-style:none; display:flex; justify-content:center; gap:50px; padding:0; margin:30px 0; }
+/* .btn-action : cv.html | .btn-sur-yeux : cours.html */
+.menu-navigation a, .btn-action, .btn-sur-yeux { color:#fff; background:#000d83; text-decoration:none; font-weight:bold; border-radius:5px; padding:10px 15px; transition:.3s; }
+.menu-navigation a { color:#000d83; background:rgba(255,255,255,.15); font-size:18px; }
+.menu-navigation a:hover, .menu-navigation a.actif { color:#fff; background:#000d83; }
 
-footer {
-  margin-top: auto; /* Pousse automatiquement le footer vers le bas */
-}
+/* === cv.html et cours.html === */
+.conteneur-cours { display:flex; flex-direction:column; align-items:center; background:rgba(255,255,255,.3); padding:30px; border-radius:15px; max-width:800px; margin:0 auto; text-align:center; }
 
+/* === cv.html === */
+.cv-media { max-width:600px; border-radius:8px; object-fit:contain; background:#fff; box-shadow:0 4px 8px #0003; }
+.cv-boutons { flex-wrap:wrap; margin-top:20px; justify-content:center; }
+.btn-action { border:none; cursor:pointer; font-size:14px; }
+.btn-action:hover, .btn-sur-yeux:hover /* cours.html */ { background:#0019b4; }
+.btn-action:hover { transform:scale(1.03); }
+.btn-telecharger { background:#28a743; }
+.btn-telecharger:hover { background:#218838; }
 
-/* === Conteneurs & Grilles === */
-.container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
+/* === cours.html : montage === */
+.zone-montage, .img-wow-superposee { position:relative; width:100%; max-width:450px; margin:20px auto; display:flex; justify-content:center; }
+.avatar-vincent { width:100%; max-width:320px; border-radius:15px; z-index:1; }
+.btn-sur-yeux, .img-wow-superposee { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+.btn-sur-yeux { top:35%; z-index:2; font-size:16px; padding:10px 20px; border-radius:6px; white-space:nowrap; box-shadow:0 4px 8px #0000004d; }
+.btn-sur-yeux:hover { transform:translate(-50%,-50%) scale(1.08); }
+.img-wow-superposee { z-index:3; pointer-events:none; }
 
-.item {
-  flex: 1 1 300px;
-}
-
-
-/* === En-tête (Header) === */
-header, .header-gauche {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-header {
-  justify-content: space-between;
-  width: 100%;
-}
-
-.logo_ulco {
-  width: 90px;
-  height: auto;
-}
-
-.batiment_ulco {
-  width: 350px;
-  max-height: 150px;
-  object-fit: cover;
-  height: auto;
-  border-radius: 20px;
-}
-
-
-/* === Menu de navigation === */
-.menu-navigation {
-  list-style: none;
-  display: flex;
-  justify-content: center;
-  gap: 50px;
-  padding: 0;
-  margin: 30px 0;
-}
-
-.menu-navigation a {
-  color: rgb(0, 13, 131);
-  text-decoration: none;
-  font-size: 18px;
-  font-weight: bold;
-  padding: 10px 15px;
-  border-radius: 5px;
-  background-color: rgba(255, 255, 255, 0.15);
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.menu-navigation a:hover,
-.menu-navigation a.actif {
-  background-color: rgb(0, 13, 131);
-  color: #ffffff;
-}
-
-
-/* === Conteneur général (Cours / CV) === */
-.conteneur-cours {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  background-color: rgba(255, 255, 255, 0.3);
-  padding: 30px;
-  border-radius: 15px;
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.cv-media {
-  width: 100%;
-  max-width: 600px;
-  height: 600px;
-  border: none;
-  border-radius: 8px;
-  object-fit: contain;
-  background: #ffffff;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.cv-boutons {
-  margin-top: 20px;
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-
-/* === Boutons === */
-.btn-action {
-  background-color: rgb(0, 13, 131);
-  color: white;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 5px;
-  cursor: pointer;
-  font-size: 14px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-.btn-action:hover {
-  background-color: rgb(0, 25, 180);
-  transform: scale(1.03);
-}
-
-.btn-telecharger {
-  background-color: #28a743;
-}
-
-.btn-telecharger:hover {
-  background-color: #218838;
-}
-
-
-/* === Zone de montage (Superposition) === */
-.zone-montage {
-  position: relative;
-  width: 100%;
-  max-width: 450px;
-  margin: 20px auto;
-  display: flex;
-  justify-content: center;
-}
-
-.avatar-vincent {
-  width: 100%;
-  max-width: 320px;
-  height: auto;
-  border-radius: 15px;
-  z-index: 1;
-}
-
-.btn-sur-yeux {
-  position: absolute;
-  top: 35%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 2;
-  background-color: rgb(0, 13, 131);
-  color: #ffffff;
-  font-size: 16px;
-  font-weight: bold;
-  text-decoration: none;
-  padding: 10px 20px;
-  border-radius: 6px;
-  white-space: nowrap;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-  transition: background-color 0.3s ease, transform 0.2s ease;
-}
-
-.btn-sur-yeux:hover {
-  background-color: rgb(0, 25, 180);
-  transform: translate(-50%, -50%) scale(1.08);
-}
-
-.img-wow-superposee {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 100%;
-  max-width: 450px;
-  height: auto;
-  z-index: 3;
-  pointer-events: none;
+/* === Mobile : toutes les pages === */
+@media (max-width:767px) {
+  header, .menu-navigation { flex-wrap:wrap; justify-content:center; }
+  .menu-navigation { gap:10px; }
+  .conteneur-cours { padding:15px; } /* cv.html et cours.html */
 }
